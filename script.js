@@ -1,3 +1,20 @@
+/* ── Capability panels ── */
+const capabilityPanels = document.querySelectorAll("[data-capability-panel]");
+
+if (capabilityPanels.length) {
+  const setActive = (panel) => {
+    capabilityPanels.forEach((p) => p.classList.remove("is-active"));
+    panel.classList.add("is-active");
+  };
+
+  capabilityPanels.forEach((panel) => {
+    panel.addEventListener("mouseenter", () => setActive(panel));
+    panel.addEventListener("focusin", () => setActive(panel));
+    panel.addEventListener("click", () => setActive(panel));
+  });
+}
+
+/* ── Header scroll state ── */
 const header = document.querySelector("[data-header]");
 const nav = document.querySelector("[data-nav]");
 const menuToggle = document.querySelector("[data-menu-toggle]");
