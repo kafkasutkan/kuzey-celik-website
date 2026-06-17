@@ -577,9 +577,9 @@ p {
 ───────────────────────────────────────────── */
 .split-section {
   display: grid;
-  grid-template-columns: minmax(0, 0.48fr) minmax(0, 0.52fr);
+  grid-template-columns: minmax(0, 0.38fr) minmax(0, 0.62fr);
   gap: clamp(36px, 7vw, 100px);
-  align-items: start;
+  align-items: center;
 }
 
 .section-kicker h2,
@@ -728,6 +728,86 @@ p {
 
 .about-cta {
   margin-top: 32px;
+}
+
+/* Sertifika notu — about sayfası yaklaşım bölümü altı */
+.about-cert-note {
+  margin-top: 28px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.about-cert-note a {
+  color: var(--primary);
+  border-bottom: 1px solid rgba(24, 125, 52, 0.38);
+  padding-bottom: 1px;
+}
+
+.about-cert-note a:hover {
+  border-color: var(--primary);
+}
+
+/* Sektör etiketleri — about proje deneyimi */
+.about-sector-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.about-sector-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--dark);
+  line-height: 1;
+}
+
+/* Sertifika şeridi — about yaklaşım bölümü altı */
+.about-certs {
+  margin-top: 44px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(24, 125, 52, 0.18);
+}
+
+.about-certs > p {
+  margin: 0 0 18px;
+  color: var(--text-muted);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.about-cert-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+}
+
+.about-cert-logos img {
+  height: 32px;
+  width: auto;
+  opacity: 0.45;
+  filter: brightness(0);
+}
+
+.about-cert-logos a {
+  font-size: 0.86rem;
+  font-weight: 900;
+  color: var(--primary);
+  border-bottom: 1px solid rgba(24, 125, 52, 0.38);
+  padding-bottom: 1px;
+  transition: border-color 180ms ease;
+  white-space: nowrap;
+}
+
+.about-cert-logos a:hover {
+  border-color: var(--primary);
 }
 
 /* ─────────────────────────────────────────────
@@ -1299,6 +1379,10 @@ p {
   transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
 }
 
+.simple-card {
+  border-top: 3px solid var(--primary);
+}
+
 .capability-card:hover,
 .simple-card:hover,
 .sector-card:hover {
@@ -1421,17 +1505,30 @@ p {
 
 .fact-grid span {
   display: grid;
-  gap: 6px;
+  gap: 4px;
+  align-content: start;
   min-height: 112px;
   padding: 18px;
-  color: rgba(255, 253, 255, 0.72);
+  color: rgba(255, 253, 255, 0.62);
   background: rgba(255, 253, 255, 0.06);
   border: 1px solid rgba(255, 253, 255, 0.14);
   border-radius: var(--radius);
 }
 
 .fact-grid strong {
+  display: block;
   color: var(--white);
+  font-size: clamp(1.45rem, 2.2vw, 2.3rem);
+  line-height: 1.06;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.fact-grid small {
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.4;
 }
 
 /* ─────────────────────────────────────────────
@@ -2175,13 +2272,16 @@ p {
   }
 
   .stats-band,
-  .card-grid.four,
   .sector-grid,
-  .fact-grid,
   .bullet-grid,
   .project-placeholder ul,
   .form-grid {
     grid-template-columns: 1fr;
+  }
+
+  /* approach cards + fact-grid stay 2-column on mobile */
+  .fact-grid strong {
+    font-size: clamp(1.1rem, 5vw, 1.45rem);
   }
 
   .stats-band article {
