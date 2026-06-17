@@ -21,81 +21,113 @@
         </span>
       </a>
 
-      <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" data-menu-toggle>
-        <span></span>
-        <span></span>
-      </button>
-
       <nav class="nav" data-nav>
-        <a class="is-active" href="index.html">Ana Sayfa</a>
         <a href="about.html">Hakkımızda</a>
         <a href="capabilities.html">Yetkinliklerimiz</a>
         <a href="projects.html">Projeler</a>
         <a href="certificates.html">Sertifikalarımız</a>
-        <a href="contact.html">İletişim</a>
-        <a class="nav-cta" href="contact.html">Teknik Görüşme Talep Edin</a>
+        <a class="nav-cta nav-cta-mobile" href="contact.html">İletişime Geçin</a>
       </nav>
+
+      <div class="header-actions">
+        <a class="nav-cta nav-cta-desktop" href="contact.html">İletişime Geçin</a>
+        <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" data-menu-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </header>
 
     <main>
       <!-- ─── HERO ─── -->
       <section class="hero section-dark">
         <div class="hero-media" aria-hidden="true">
-          <img src="assets/img/hero-steel-generated.png" alt="" />
+          <img class="hero-img" src="assets/img/hero-steel-generated.png" alt="" />
+          <video class="hero-video" autoplay muted loop playsinline>
+            <!-- Video eklemek için: <source src="assets/video/hero.mp4" type="video/mp4"> -->
+          </video>
         </div>
         <div class="hero-overlay"></div>
         <div class="container hero-inner">
           <p class="eyebrow">Kuzey Çelik Konstrüksiyon</p>
-          <h1>Çelik projelerde güvenilir çözüm ortağınız.</h1>
+          <h1>Mühendislikten montaja, güvenilir çelik çözüm ortağınız.</h1>
           <p>
-            1980'den bu yana endüstriyel tesis, fabrika ve depo projelerinde; mühendislik, detaylandırma, çelik konstrüksiyon imalatı ve montaj süreçlerini tek bir teknik plan altında yönetiyoruz.
+            Mühendislik, imalat ve montaj süreçlerini tek çatı altında yöneterek çelik yapı projelerinizde başından sonuna yanınızdayız.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="contact.html">Projenizi Görüşelim</a>
             <a class="button button-ghost" href="capabilities.html">Yetkinliklerimizi İnceleyin</a>
           </div>
         </div>
+
+        <!-- Referans şirket logoları — sağdan sola akan marke -->
+        <div class="hero-strip" aria-hidden="true">
+          <div class="logo-marquee">
+            <div class="logo-marquee-track">
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans A</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans B</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans C</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans D</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans E</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans F</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans G</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans H</span></span>
+              <!-- Döngü için tekrar -->
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans A</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans B</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans C</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans D</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans E</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans F</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans G</span></span>
+              <span class="ref-logo-item"><span class="ref-logo-ph">Referans H</span></span>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <!-- ─── PROOF / STATS BANDI ─── -->
+      <!-- ─── ABOUT ─── -->
+      <section class="section about-section">
+        <div class="container about-split">
+
+          <div class="about-visual" aria-hidden="true">
+            <div class="about-since">
+              <span>1980</span>
+              <small>Gebze, Kocaeli</small>
+            </div>
+          </div>
+
+          <div class="about-body">
+            <p class="eyebrow">Hakkımızda</p>
+            <h2>Tek teknik muhatap olarak, kırk beş yıldır yanınızdayız.</h2>
+            <div class="about-prose">
+              <p>Kuzey Çelik, çelik konstrüksiyon projelerinde mühendislik, imalat ve montaj süreçlerini tek bir ekip altında yürüten bir firmadır. Sahadan edindiğimiz tecrübe; projeye başlamadan önce riskleri görmek, üretimi doğru planlamak ve teslimatı program dahilinde gerçekleştirmek için güçlü bir temel oluşturuyor.</p>
+              <p>Gebze'deki üretim tesisimiz ve kendi mühendislik kadromuzla; küçük ölçekli sanayi yapılarından büyük altyapı projelerine kadar geniş bir yelpazede hizmet sunuyoruz.</p>
+            </div>
+            <a class="button button-dark about-cta" href="about.html">Firmamızı Tanıyın</a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ─── PROOF / STATS BANDI (about altında) ─── -->
       <section class="proof-band" aria-label="Güven göstergeleri">
         <article>
-          <strong>1980'den beri</strong>
-          <span>Çelik yapı projelerinde saha deneyimi</span>
+          <strong>+45 senedir</strong>
+          <span>Çelik konstrüksiyon projelerinde saha ve üretim deneyimi</span>
         </article>
         <article>
           <strong>500+ proje</strong>
-          <span>Yurtiçi ve yurtdışında tamamlanan uygulama</span>
+          <span>Yurtiçi ve yurtdışında tamamlanan çelik yapı uygulaması</span>
         </article>
         <article>
           <strong>4.000+ ton/yıl</strong>
           <span>Planlı çelik konstrüksiyon üretim kapasitesi</span>
         </article>
         <article>
-          <strong>Yurtiçi &amp; Yurtdışı</strong>
-          <span>Farklı ölçekte proje ve saha deneyimi</span>
+          <strong>6 Sektör</strong>
+          <span>Endüstriyel, enerji, altyapı ve daha fazlasında proje deneyimi</span>
         </article>
-      </section>
-
-      <!-- ─── ABOUT ─── -->
-      <section class="section">
-        <div class="container about-split">
-          <div class="section-kicker">
-            <p class="eyebrow">Hakkımızda</p>
-            <h2>Çelik yapı projelerinde tek teknik muhatap.</h2>
-          </div>
-          <div class="about-content">
-            <div class="prose">
-              <p>
-                Kuzey Çelik, çelik yapı projelerini yalnızca imalat işi olarak değil; mühendislik, üretim, sevkiyat ve montaj kararlarının birlikte yönetildiği teknik bir süreç olarak ele alır. 1980'den bu yana edindiğimiz saha tecrübesini, Gebze'deki üretim altyapımız ve kendi mühendislik ekibimizle birleştirerek endüstriyel yapılar için uygulanabilir çözümler sunuyoruz.
-              </p>
-              <p>
-                Gebze'deki 15.000 m² operasyon alanımız ve 3.200 m² kapalı üretim tesisimiz, farklı ölçeklerdeki çelik konstrüksiyon projelerini planlı ve kontrollü şekilde yönetmemizi destekler.
-              </p>
-            </div>
-            <a class="text-link" href="about.html">Kuzey Çelik'i Tanıyın</a>
-          </div>
-        </div>
       </section>
 
       <!-- ─── CAPABILITIES — Keel tarzı genişleyen paneller ─── -->
@@ -105,7 +137,7 @@
             <p class="eyebrow">Yetkinliklerimiz</p>
             <h2>Mühendislikten montaja, sahada karşılığı olan yetkinlikler.</h2>
             <p>
-              Çelik yapı projelerinde doğru sonuç; detaylandırma, imalat, kalite kontrol, sevkiyat ve montaj süreçlerinin birlikte planlanmasıyla ortaya çıkar. Kuzey Çelik, her aşamada uygulanabilir ve kontrol edilebilir çözümler üretir.
+              Çelik yapı projelerinde doğru sonuç; detaylandırma, imalat, kalite kontrol ve montaj süreçlerinin birlikte planlanmasıyla ortaya çıkar. Kuzey Çelik, her aşamada uygulanabilir ve kontrol edilebilir çözümler üretir.
             </p>
           </div>
 
@@ -171,149 +203,205 @@
         </div>
       </section>
 
-      <!-- ─── MARKETS — yatay görsel rail ─── -->
-      <section class="section markets-section">
+      <!-- ─── SEKTÖRLER + PROJELER birleşik sekme arayüzü ─── -->
+      <section class="section sectors-projects-section">
         <div class="container">
           <div class="section-header wide">
-            <p class="eyebrow">Uzmanlık Alanları</p>
-            <h2>Endüstriyel yapılarda güçlü uzmanlık.</h2>
-            <p>Çelik yapı projelerinde farklı sektör ve ölçeklerde edindiğimiz uygulama deneyimini sahaya taşırız.</p>
+            <p class="eyebrow">Sektörler &amp; Projeler</p>
+            <h2>Hizmet Verdiğimiz Sektörler</h2>
+            <p>Bir sektör seçin ve o alanda gerçekleştirdiğimiz proje örneklerini inceleyin.</p>
           </div>
-          <div class="markets-rail">
-            <a class="market-card" href="projects.html">
-              <div class="market-card-img" style="background-image: url('assets/img/market-industrial.jpg')"></div>
-              <div class="market-card-body">
-                <h3>Endüstriyel Tesisler</h3>
-                <p>Üretim, proses ve ağır sanayi yapılarında taşıyıcı çelik sistem çözümleri.</p>
-                <span class="market-arrow" aria-hidden="true">→</span>
-              </div>
-            </a>
-            <a class="market-card" href="projects.html">
-              <div class="market-card-img" style="background-image: url('assets/img/market-factory.jpg')"></div>
-              <div class="market-card-body">
-                <h3>Fabrikalar &amp; Depolar</h3>
-                <p>Geniş açıklık, hızlı kurulum ve operasyonel verimlilik gerektiren yapılar.</p>
-                <span class="market-arrow" aria-hidden="true">→</span>
-              </div>
-            </a>
-            <a class="market-card" href="projects.html">
-              <div class="market-card-img" style="background-image: url('assets/img/market-energy.jpg')"></div>
-              <div class="market-card-body">
-                <h3>Enerji Yapıları</h3>
-                <p>Enerji tesisleri ve teknik altyapı projeleri için çelik konstrüksiyon çözümleri.</p>
-                <span class="market-arrow" aria-hidden="true">→</span>
-              </div>
-            </a>
-            <a class="market-card" href="projects.html">
-              <div class="market-card-img" style="background-image: url('assets/img/market-infrastructure.jpg')"></div>
-              <div class="market-card-body">
-                <h3>Altyapı &amp; Ulaşım</h3>
-                <p>Dayanıklılık, güvenlik ve uygulama hassasiyeti gerektiren çelik yapılar.</p>
-                <span class="market-arrow" aria-hidden="true">→</span>
-              </div>
-            </a>
-            <a class="market-card" href="projects.html">
-              <div class="market-card-img" style="background-image: url('assets/img/market-roof.jpg')"></div>
-              <div class="market-card-body">
-                <h3>Büyük Açıklıklı Çatı Sistemleri</h3>
-                <p>Depo, üretim, lojistik ve spor yapıları için geniş açıklıklı çözümler.</p>
-                <span class="market-arrow" aria-hidden="true">→</span>
-              </div>
-            </a>
-            <a class="market-card" href="projects.html">
-              <div class="market-card-img" style="background-image: url('assets/img/market-custom.jpg')"></div>
-              <div class="market-card-body">
-                <h3>Özel Tasarım Çelik Yapılar</h3>
-                <p>Standart çözümlerin ötesinde mühendislik ve uygulama gerektiren projeler.</p>
-                <span class="market-arrow" aria-hidden="true">→</span>
-              </div>
-            </a>
+
+          <div class="sector-tabs" role="tablist" aria-label="Uzmanlık alanları">
+            <button class="sector-tab is-active" data-sector-tab="industrial" role="tab" aria-selected="true">Endüstriyel Tesisler</button>
+            <button class="sector-tab" data-sector-tab="factory" role="tab" aria-selected="false">Fabrikalar &amp; Depolar</button>
+            <button class="sector-tab" data-sector-tab="energy" role="tab" aria-selected="false">Enerji Yapıları</button>
+            <button class="sector-tab" data-sector-tab="infrastructure" role="tab" aria-selected="false">Altyapı &amp; Ulaşım</button>
+            <button class="sector-tab" data-sector-tab="roof" role="tab" aria-selected="false">Büyük Açıklıklı Çatı</button>
+            <button class="sector-tab" data-sector-tab="custom" role="tab" aria-selected="false">Özel Tasarım</button>
           </div>
+
+          <div class="sector-panels">
+            <div class="sector-panel is-active" data-sector-panel="industrial" role="tabpanel">
+              <div class="sector-panel-layout">
+                <div class="sector-panel-info">
+                  <h3>Endüstriyel Tesisler</h3>
+                  <p>Üretim tesisleri, proses yapıları ve ağır sanayi yapılarında; yüksek taşıyıcılık, güvenli montaj ve uzun ömürlü kullanım beklentilerine uygun çelik konstrüksiyon çözümleri sunuyoruz.</p>
+                </div>
+                <div class="sector-project-cards">
+                  <a class="sector-project-card" href="projects.html" style="--card-bg: url('assets/img/market-industrial.jpg')">
+                    <div class="sector-project-card-inner">
+                      <span class="sector-project-label">Proje Deneyimi</span>
+                      <h4>Endüstriyel Tesis</h4>
+                      <span class="sector-project-link">Projeleri İncele →</span>
+                    </div>
+                  </a>
+                  <a class="sector-project-card" href="projects.html" style="--card-bg: url('assets/img/hero-steel-generated.png')">
+                    <div class="sector-project-card-inner">
+                      <span class="sector-project-label">Proje Deneyimi</span>
+                      <h4>Çelik Konstrüksiyon</h4>
+                      <span class="sector-project-link">Projeleri İncele →</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="sector-panel" data-sector-panel="factory" role="tabpanel" aria-hidden="true">
+              <div class="sector-panel-layout">
+                <div class="sector-panel-info">
+                  <h3>Fabrikalar &amp; Depolar</h3>
+                  <p>Geniş açıklık, hızlı kurulum ve operasyonel verimlilik gerektiren fabrika ve depo projelerinde mühendislikten montaja kadar bütüncül çözüm sunuyoruz.</p>
+                </div>
+                <div class="sector-project-cards">
+                  <a class="sector-project-card" href="projects.html" style="--card-bg: url('assets/img/market-factory.jpg')">
+                    <div class="sector-project-card-inner">
+                      <span class="sector-project-label">Proje Deneyimi</span>
+                      <h4>Fabrika Yapısı</h4>
+                      <span class="sector-project-link">Projeleri İncele →</span>
+                    </div>
+                  </a>
+                  <a class="sector-project-card" href="projects.html" style="--card-bg: url('assets/img/market-industrial.jpg')">
+                    <div class="sector-project-card-inner">
+                      <span class="sector-project-label">Proje Deneyimi</span>
+                      <h4>Lojistik Depo</h4>
+                      <span class="sector-project-link">Projeleri İncele →</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="sector-panel" data-sector-panel="energy" role="tabpanel" aria-hidden="true">
+              <div class="sector-panel-layout">
+                <div class="sector-panel-info">
+                  <h3>Enerji Yapıları</h3>
+                  <p>Enerji tesisleri ve teknik altyapı yapılarında, proje gereksinimlerine uygun çelik taşıyıcı sistemlerin imalat ve montaj süreçlerini planlı şekilde yürütüyoruz.</p>
+                </div>
+                <div class="sector-project-cards">
+                  <a class="sector-project-card" href="projects.html" style="--card-bg: url('assets/img/market-energy.jpg')">
+                    <div class="sector-project-card-inner">
+                      <span class="sector-project-label">Proje Deneyimi</span>
+                      <h4>Enerji Tesisi</h4>
+                      <span class="sector-project-link">Projeleri İncele →</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="sector-panel" data-sector-panel="infrastructure" role="tabpanel" aria-hidden="true">
+              <div class="sector-panel-layout">
+                <div class="sector-panel-info">
+                  <h3>Altyapı &amp; Ulaşım</h3>
+                  <p>Altyapı ve ulaşım yapılarında ihtiyaç duyulan çelik yapı çözümlerinde güvenlik, dayanıklılık ve uygulama hassasiyetini ön planda tutuyoruz.</p>
+                </div>
+                <div class="sector-project-cards">
+                  <a class="sector-project-card" href="projects.html" style="--card-bg: url('assets/img/market-infrastructure.jpg')">
+                    <div class="sector-project-card-inner">
+                      <span class="sector-project-label">Proje Deneyimi</span>
+                      <h4>Altyapı Projesi</h4>
+                      <span class="sector-project-link">Projeleri İncele →</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="sector-panel" data-sector-panel="roof" role="tabpanel" aria-hidden="true">
+              <div class="sector-panel-layout">
+                <div class="sector-panel-info">
+                  <h3>Büyük Açıklıklı Çatı Sistemleri</h3>
+                  <p>Depo, üretim, lojistik ve spor tesislerinde büyük açıklıklı çelik çatı sistemleri için uygulanabilir ve verimli çözümler geliştiriyoruz.</p>
+                </div>
+                <div class="sector-project-cards">
+                  <a class="sector-project-card" href="projects.html" style="--card-bg: url('assets/img/market-roof.jpg')">
+                    <div class="sector-project-card-inner">
+                      <span class="sector-project-label">Proje Deneyimi</span>
+                      <h4>Büyük Açıklıklı Çatı</h4>
+                      <span class="sector-project-link">Projeleri İncele →</span>
+                    </div>
+                  </a>
+                  <a class="sector-project-card" href="projects.html" style="--card-bg: url('assets/img/market-factory.jpg')">
+                    <div class="sector-project-card-inner">
+                      <span class="sector-project-label">Proje Deneyimi</span>
+                      <h4>Spor Tesisi Çatısı</h4>
+                      <span class="sector-project-link">Projeleri İncele →</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="sector-panel" data-sector-panel="custom" role="tabpanel" aria-hidden="true">
+              <div class="sector-panel-layout">
+                <div class="sector-panel-info">
+                  <h3>Özel Tasarım Çelik Yapılar</h3>
+                  <p>Standart çözümlerin yeterli olmadığı projelerde, mimari ve mühendislik gerekliliklerine uygun özel çelik yapı çözümleri sunuyoruz.</p>
+                </div>
+                <div class="sector-project-cards">
+                  <a class="sector-project-card" href="projects.html" style="--card-bg: url('assets/img/market-custom.jpg')">
+                    <div class="sector-project-card-inner">
+                      <span class="sector-project-label">Proje Deneyimi</span>
+                      <h4>Özel Çelik Yapı</h4>
+                      <span class="sector-project-link">Projeleri İncele →</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a class="button button-primary section-action" href="projects.html">Tüm Projeleri Gör</a>
         </div>
       </section>
 
-      <!-- ─── QUALITY / PROCESS PROMISE ─── -->
-      <section class="section quality-section">
+      <!-- ─── ÇALIŞMA TAAHHÜDÜMÜz ─── -->
+      <section class="section pledge-section">
         <div class="container">
           <div class="section-header">
-            <p class="eyebrow">Çalışma Yaklaşımımız</p>
-            <h2>Projeyi yalnızca üretmeyiz; süreci kontrol altında tutarız.</h2>
+            <p class="eyebrow">Çalışma Taahhüdümüz</p>
+            <h2>Her projede aynı disiplin, aynı standart.</h2>
             <p>
-              Kuzey Çelik için başarılı bir çelik yapı projesi; doğru detaylandırma, kontrollü üretim, zamanında sevkiyat, güvenli montaj ve şeffaf koordinasyonun birlikte ilerlemesiyle mümkün olur.
+              Kuzey Çelik ile çalışırken yalnızca üretim değil; süreç yönetimi, iletişim ve sahada karşılığı olan teknik destek de taahhüt altına girer.
             </p>
           </div>
-          <div class="quality-grid">
-            <div class="quality-card">
-              <span class="quality-num">01</span>
-              <h3>Uygulanabilir Detaylandırma</h3>
-              <p>Üretim ve montaj öncesi teknik belirsizlikleri azaltan detay çözümleri geliştiririz.</p>
+          <div class="pledge-grid">
+            <div class="pledge-card">
+              <span class="pledge-num">01</span>
+              <h3>Üstün İşçilik</h3>
+              <p>Deneyimli kadromuz, modern makine parkımız ve katı kalite kontrol süreçlerimizle her projeyi aynı titizlikle üretiyoruz.</p>
             </div>
-            <div class="quality-card">
-              <span class="quality-num">02</span>
-              <h3>Kontrollü İmalat</h3>
-              <p>Ölçü, kaynak, malzeme ve kalite kontrollerini üretim sürecinin parçası olarak ele alırız.</p>
+            <div class="pledge-card">
+              <span class="pledge-num">02</span>
+              <h3>Şeffaf İletişim</h3>
+              <p>Proje sürecinizde ne olduğunu her zaman bilirsiniz. Üretim, sevkiyat ve saha uygulamalarında düzenli güncelleme sağlıyoruz.</p>
             </div>
-            <div class="quality-card">
-              <span class="quality-num">03</span>
-              <h3>Şeffaf Koordinasyon</h3>
-              <p>Proje paydaşlarıyla düzenli iletişim kurarak sürecin öngörülebilir ilerlemesini destekleriz.</p>
+            <div class="pledge-card">
+              <span class="pledge-num">03</span>
+              <h3>Kalite Güvencesi</h3>
+              <p>Malzemeden kaynağa, ölçüden montaja her aşamada denetim uygulayarak standartlara uygunluğu belgeleyerek takip ediyoruz.</p>
             </div>
-            <div class="quality-card">
-              <span class="quality-num">04</span>
-              <h3>Güvenli Montaj</h3>
-              <p>Saha koşulları, ekipman, sevkiyat ve iş güvenliği planıyla uygulama sürecini yönetiriz.</p>
+            <div class="pledge-card">
+              <span class="pledge-num">04</span>
+              <h3>Tek Muhatap, Tam Sorumluluk</h3>
+              <p>Mühendislikten montaja her aşamayı tek ekip yürütür. Koordinasyon sorunu yaşamazsınız; tek bir teknik muhatapla işinizi teslim alırsınız.</p>
             </div>
           </div>
-        </div>
-      </section>
-
-      <!-- ─── PROJECTS PREVIEW ─── -->
-      <section class="section section-muted projects-preview-section">
-        <div class="container">
-          <div class="section-header wide">
-            <p class="eyebrow">Projeler</p>
-            <h2>Sahada karşılığı olan proje deneyimi.</h2>
-            <p>Endüstriyel tesislerden fabrika ve depo yapılarına kadar farklı ölçeklerde çelik konstrüksiyon projelerinde yer aldık.</p>
-          </div>
-          <div class="project-preview-grid">
-            <a class="project-preview-card" href="projects.html">
-              <div class="project-preview-img" style="background-image: url('assets/img/market-industrial.jpg')"></div>
-              <div class="project-preview-body">
-                <span class="eyebrow">Proje Deneyimi</span>
-                <h3>Endüstriyel Tesis Projeleri</h3>
-                <p>Bu alandaki proje deneyimimizi inceleyin.</p>
-              </div>
-            </a>
-            <a class="project-preview-card" href="projects.html">
-              <div class="project-preview-img" style="background-image: url('assets/img/market-factory.jpg')"></div>
-              <div class="project-preview-body">
-                <span class="eyebrow">Proje Deneyimi</span>
-                <h3>Fabrika &amp; Depo Yapıları</h3>
-                <p>Bu alandaki proje deneyimimizi inceleyin.</p>
-              </div>
-            </a>
-            <a class="project-preview-card" href="projects.html">
-              <div class="project-preview-img" style="background-image: url('assets/img/market-energy.jpg')"></div>
-              <div class="project-preview-body">
-                <span class="eyebrow">Proje Deneyimi</span>
-                <h3>Enerji ve Altyapı Yapıları</h3>
-                <p>Bu alandaki proje deneyimimizi inceleyin.</p>
-              </div>
-            </a>
-          </div>
-          <a class="button button-dark section-action" href="projects.html">Projelerimizi İnceleyin</a>
         </div>
       </section>
 
       <!-- ─── FINAL CTA ─── -->
-      <section class="cta section-dark">
-        <div class="container cta-inner">
-          <div>
-            <p class="eyebrow">Proje Kapsamı</p>
-            <h2>Çelik yapı projenizi birlikte teknik olarak değerlendirelim.</h2>
-            <p>Proje kapsamınızı, lokasyonunuzu ve ihtiyaç duyduğunuz hizmeti paylaşın; mühendislik, imalat ve montaj açısından en doğru yaklaşımı birlikte planlayalım.</p>
+      <section class="cta">
+        <div class="container cta-center">
+          <div class="cta-content">
+            <p class="eyebrow">İletişim</p>
+            <h2>Projeyi birlikte planlayalım.</h2>
+            <p>İhtiyacınızı bize anlatın. Kapsam, lokasyon ve teknik gereklilikler ne olursa olsun, size uygun yaklaşımı birlikte belirleyelim.</p>
           </div>
-          <a class="button button-primary" href="contact.html">İletişime Geçin</a>
+          <div class="cta-actions">
+            <a class="button button-primary" href="contact.html">İletişime Geçin</a>
+          </div>
         </div>
       </section>
     </main>
@@ -323,6 +411,13 @@
         <div>
           <strong>Kuzey Çelik Konstrüksiyon</strong>
           <p>1980'den bu yana endüstriyel yapılar için mühendislik, imalat ve montaj.</p>
+          <div class="footer-certs">
+            <img src="assets/certificates/iso-9001.png" alt="ISO 9001" />
+            <img src="assets/certificates/iso-3834.png" alt="ISO 3834" />
+            <img src="assets/certificates/en-1090.png" alt="EN 1090" />
+            <img src="assets/certificates/iso-14001.svg" alt="ISO 14001" />
+            <img src="assets/certificates/iso-45001.svg" alt="ISO 45001" />
+          </div>
         </div>
         <nav aria-label="Footer menü">
           <a href="about.html">Hakkımızda</a>

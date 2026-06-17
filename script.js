@@ -1,3 +1,32 @@
+/* ── Sector tabs ── */
+const sectorTabs = document.querySelectorAll("[data-sector-tab]");
+const sectorPanels = document.querySelectorAll("[data-sector-panel]");
+
+if (sectorTabs.length) {
+  sectorTabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const sector = tab.dataset.sectorTab;
+
+      sectorTabs.forEach((t) => {
+        t.classList.remove("is-active");
+        t.setAttribute("aria-selected", "false");
+      });
+      sectorPanels.forEach((p) => {
+        p.classList.remove("is-active");
+        p.setAttribute("aria-hidden", "true");
+      });
+
+      tab.classList.add("is-active");
+      tab.setAttribute("aria-selected", "true");
+      const active = document.querySelector(`[data-sector-panel="${sector}"]`);
+      if (active) {
+        active.classList.add("is-active");
+        active.removeAttribute("aria-hidden");
+      }
+    });
+  });
+}
+
 /* ── Capability panels ── */
 const capabilityPanels = document.querySelectorAll("[data-capability-panel]");
 
